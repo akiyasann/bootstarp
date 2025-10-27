@@ -1,0 +1,75 @@
+/* ================
+   Base Style
+================ /
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/ Navbar /
+.navbar-brand {
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link {
+  color: #f0f0f0 !important;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/ Header /
+header {
+  background: linear-gradient(180deg, #ffffff 60%, #f1f1f1 100%);
+}
+
+.profile-pic {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border: 6px solid #eaeaea;
+}
+
+header h1 {
+  font-weight: 700;
+  color: #222;
+}
+
+header p a {
+  text-decoration: none;
+  color: #0d6efd;
+}
+
+header p a:hover {
+  text-decoration: underline;
+}
+
+.intro {
+  max-width: 600px;
+  margin: auto;
+  font-size: 1.05rem;
+  color: #555;
+}
+
+/ Section Titles /
+section h2 {
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/ Lists /
+.list-group-item {
+  background: #fff;
+  border-color: #eee;
+}
+
+/ Footer */
+footer {
+  font-size: 0.9rem;
+  margin-top: 50px;
+}
